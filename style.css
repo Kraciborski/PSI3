@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 1.5rem;
+
+  background-color: hsl(275, 100%, 97%);
+
+  background-image: url('background-pattern-desktop.svg');
+
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.faq-card {
+  background-color: white;
+
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+}
+
+.faq-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  margin-bottom: 2rem;
+}
+
+.faq-header h1 {
+  font-size: 3rem;
+  color: hsl(292, 42%, 14%);
+}
+
+.faq-item {
+  padding: 1.5rem 0;
+
+  border-bottom: 1px solid hsl(275, 100%, 97%);
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-question {
+  width: 100%;
+
+  background: transparent;
+  border: none;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 1rem;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.faq-question span {
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  color: hsl(292, 42%, 14%);
+
+  transition: color 0.3s ease;
+}
+
+.faq-question:hover span {
+  color: hsl(281, 83%, 54%);
+}
+
+.faq-question:focus-visible {
+  outline: 2px solid hsl(281, 83%, 54%);
+  outline-offset: 5px;
+
+  border-radius: 8px;
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.faq-answer {
+  max-height: 0;
+
+  overflow: hidden;
+
+  transition: max-height 0.3s ease;
+}
+
+.faq-answer p {
+  margin-top: 1rem;
+
+  color: hsl(292, 16%, 49%);
+
+  line-height: 1.6;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+}
+
+@media (max-width: 768px) {
+
+  body {
+
+    background-image: url('background-pattern-mobile.svg');
+
+    padding: 1rem;
+  }
+
+  .faq-card {
+    padding: 1.5rem;
+  }
+
+  .faq-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .faq-question span {
+    font-size: 1rem;
+  }
+}
